@@ -1,0 +1,31 @@
+# Local datasets and generated training artifacts
+data/
+outputs/
+
+# Large model/checkpoint files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+
+# Python/Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local build/export folders
+.dist/
+_docx_build/
+
+# Environment and editor files
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
